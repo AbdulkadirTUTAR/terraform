@@ -1,9 +1,21 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> ae857e7482c57ea336931f9407ae8d8baa6e0a19
 .terraform/
 *.tfstate
 *.tfstate.*
 *.tfvars
 !*.tfvars.example
+<<<<<<< HEAD
+=======
+*.tfplan
+>>>>>>> ae857e7482c57ea336931f9407ae8d8baa6e0a19
 crash.log
 crash.*.log
 *.pem
 *.key
+<<<<<<< HEAD
+=======
+
+>>>>>>> ae857e7482c57ea336931f9407ae8d8baa6e0a19
